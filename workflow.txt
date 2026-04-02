@@ -1,0 +1,8 @@
+==================== WORKFLOW 1: Maintenance Request Management ====================
+(To be filled by Member 1)
+
+==================== WORKFLOW 2: Room Allocation & Hostel Services ====================
+(To be filled by Member 2)
+
+==================== WORKFLOW 3: Leave Request & Gate Pass Management ====================
+(To be filled by Member 3)
