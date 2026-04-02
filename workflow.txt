@@ -2,7 +2,23 @@
 (To be filled by Member 1)
 
 ==================== WORKFLOW 2: Room Allocation & Hostel Services ====================
-(To be filled by Member 2)
+Description:
+This workflow manages student room allocation and access to hostel services.
+
+Steps:
+1. Student logs into their dashboard.
+2. Student submits a room request or updates existing room preferences.
+3. System checks room availability and hostel rules.
+4. System queues the request for warden approval.
+5. Warden views all pending room requests submitted by students.
+6. Warden approves or rejects requests.
+7. System updates student records and notifies students about status changes.
+
+Key Features:
+- Room request submission
+- Room availability checks
+- Warden approval dashboard
+- Notification system for updates
 
 ==================== WORKFLOW 3: Leave Request & Gate Pass Management ====================
 (To be filled by Member 3)
