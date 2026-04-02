@@ -5,4 +5,20 @@
 (To be filled by Member 2)
 
 ==================== WORKFLOW 3: Leave Request & Gate Pass Management ====================
-(To be filled by Member 3)
+Description:
+This workflow handles the submission of leave requests by students and the issuance of a gate pass upon warden approval.
+
+Steps:
+1. Student logs into the dashboard and accesses the "Leave Request" section.
+2. Student submits a new leave request specifying departure date, return date, destination, and the reason for leaving.
+3. System logs the new leave request with a "PENDING" status and notifies the assigned warden.
+4. Warden views the pending leave requests on their dashboard.
+5. Warden reviews the request details. If approved, the system generates a digital Gate Pass and updates the status to "APPROVED". If rejected, the status updates to "REJECTED" with an optional note.
+6. Student receives an immediate notification regarding the decision.
+7. Upon leaving the premises, the student presents the digital Gate Pass to the gate security.
+
+Key Features:
+- Transparent submission and tracking of leave requests
+- Digital overview for warden to batch approve/reject
+- Automatic issuance of a digital gate pass upon approval
+- Instant notification to student on status update
