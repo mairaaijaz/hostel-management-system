@@ -1,5 +1,19 @@
 ==================== WORKFLOW 1: Maintenance Request Management ====================
-(To be filled by Member 1)
+Description:
+This workflow handles the submission and resolution of student maintenance requests.
+
+Steps:
+1. Student logs into the dashboard and accesses the Maintenance section.
+2. Student submits a new request with details (e.g., plumbing, electric) and priority.
+3. System routes the request to the hostel administration/warden.
+4. Warden views the maintenance logs and assigns staff to resolve it.
+5. Warden updates the status of the request (e.g., IN_PROGRESS, RESOLVED).
+6. Student is notified of status changes.
+
+Key Features:
+- Create, track, and update maintenance requests
+- Categorization and priority settings
+- Status updates and resolution tracking
 
 ==================== WORKFLOW 2: Room Allocation & Hostel Services ====================
 (To be filled by Member 2)
